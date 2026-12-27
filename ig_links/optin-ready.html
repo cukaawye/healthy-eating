@@ -1,0 +1,70 @@
+<style>
+    :root {
+        --primary: #7a9e7e;
+        --primary-dark: #5d7a62;
+        --bg: #f7f9f7;
+        --text-dark: #333;
+        --text-gray: #555;
+        --white: #ffffff;
+    }
+    
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; background: var(--bg); color: var(--text-dark); line-height: 1.7; font-size: 17px; }
+    .optin-wrapper { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 64px 24px; }
+    .content-box { background: var(--white); border-radius: 20px; padding: 56px 48px; box-shadow: 0 8px 40px rgba(0,0,0,0.06); }
+    .headline { font-size: 38px; font-weight: 700; line-height: 1.25; margin-bottom: 20px; color: var(--text-dark); }
+    .subheadline { font-size: 20px; color: var(--text-gray); margin-bottom: 36px; line-height: 1.5; }
+    .benefit-list { margin-bottom: 40px; }
+    .benefit-item { display: flex; align-items: flex-start; margin-bottom: 18px; font-size: 17px; color: var(--text-dark); }
+    .benefit-item .check { color: var(--primary); font-size: 20px; margin-right: 14px; flex-shrink: 0; }
+    .form-row { margin-bottom: 16px; }
+    .form-label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 8px; color: var(--text-dark); }
+    .form-input { width: 100%; padding: 16px 18px; font-size: 17px; border: 2px solid #e0e0e0; border-radius: 10px; background: var(--white); }
+    .form-input:focus { outline: none; border-color: var(--primary); }
+    .submit-btn { width: 100%; background: var(--primary); color: white; font-size: 18px; font-weight: 600; padding: 20px; border: none; border-radius: 10px; cursor: pointer; transition: all 0.3s ease; }
+    .submit-btn:hover { background: var(--primary-dark); }
+    .trust-line { font-size: 13px; color: #888; text-align: center; margin-top: 16px; }
+    .social-proof { text-align: center; font-size: 14px; color: var(--text-gray); margin-top: 32px; padding-top: 24px; border-top: 1px solid #eee; }
+    .social-proof .highlight { color: var(--primary-dark); font-weight: 600; }
+    @media (max-width: 600px) { .headline { font-size: 30px; } .subheadline { font-size: 18px; } .content-box { padding: 40px 28px; } .benefit-item { font-size: 16px; } }
+    @media (max-width: 480px) { .headline { font-size: 26px; } .content-box { padding: 32px 20px; } .optin-wrapper { padding: 40px 16px; } }
+</style>
+
+<div class="optin-wrapper">
+    <div class="content-box">
+        <h1 class="headline">You don't have to be okay. You just have to show up.</h1>
+        
+        <p class="subheadline">Get the free "Green Enough" Daily Check-In — a 2-minute PDF that helps you come back to yourself on hard days.</p>
+        
+        <div class="benefit-list">
+            <div class="benefit-item">
+                <span class="check">✔</span>
+                <span>3 gentle questions that take 2 minutes — no journaling experience needed</span>
+            </div>
+            <div class="benefit-item">
+                <span class="check">✔</span>
+                <span>A weekly mantra pulled from words that have already helped thousands of people</span>
+            </div>
+            <div class="benefit-item">
+                <span class="check">✔</span>
+                <span>Permission to stop chasing perfect and start feeling okay</span>
+            </div>
+        </div>
+        
+        <form class="optin-form" method="post" action="{{FORM_ACTION_URL}}">
+            <div class="form-row">
+                <label class="form-label">First name</label>
+                <input type="text" name="firstname" class="form-input" placeholder="Your first name" required>
+            </div>
+            <div class="form-row">
+                <label class="form-label">Email</label>
+                <input type="email" name="email" class="form-input" placeholder="your@email.com" required>
+            </div>
+            <button type="submit" class="submit-btn">Send me the free check-in →</button>
+        </form>
+        
+        <p class="trust-line">No spam. No pressure. Just a gentle nudge to your inbox. Unsubscribe any time.</p>
+        
+        <p class="social-proof">Loved by <span class="highlight">12,000+ people</span> on Pinterest who needed a softer approach to self-care.</p>
+    </div>
+</div>
